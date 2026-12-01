@@ -5,6 +5,10 @@
 figure{margin:1rem 0}
 figure img{width:100%;border-radius:10px;display:block}
 figcaption{font-size:.85rem;color:var(--erde-hell);margin-top:.3rem}
+ .bilder-paar{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1rem 0}
+.bilder-paar figure{margin:0}
+.bilder-paar img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+@media (max-width:600px){.bilder-paar{grid-template-columns:1fr}} 
 </style>  
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,10 +26,16 @@ figcaption{font-size:.85rem;color:var(--erde-hell);margin-top:.3rem}
 und Ernährung im Emmental mit der Natur zusammenhängen. Die Landwirtschaft hat einen grossen Einfluss auf die Umwelt und somit auch auf uns. Die Posten beleuchten unterschiedliche Aspekte der Landwirtschaft und zeigen nachhaltige Lösungen für die Region auf. An jedem Posten findest du einen QR-Code,
 der dich direkt zur passenden Seite führt.</p>
 
-<figure>
-  <img src="bilder/Emmental.jpeg" alt="Ausblick auf das Emmental">
-  <figcaption>Eine Vielzahl solcher Aussichten erwarten dich auf dem Lehrpfad. Quelle: Eigene Aufnahme</figcaption>
-</figure>
+<div class="bilder-paar">
+  <figure>
+    <img src="../bilder/Emmental.jpeg" alt="Ausblick auf das Emmental">
+    <figcaption>Blick auf Hügel, Berge und einen Hof im Emmental. Eine Vielzahl solcher Aussichten erwarten dich auf dem Lehrpfad. Quelle: Eigene Aufnahme</figcaption>
+  </figure>
+  <figure>
+    <img src="../bilder/oberburg.jpeg" alt="Ausblick auf Oberburg">
+    <figcaption>Aussicht mit Blick in Richtung Burgdorf. Quelle: Eigene Aufnahme</figcaption>
+  </figure>
+</div>
 
 <h2>Die Posten</h2>
 <ol class="route">
